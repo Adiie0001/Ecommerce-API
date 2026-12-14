@@ -9,6 +9,7 @@ Production-grade REST API built with ASP.NET Core 10 LTS, EF Core + SQLite, JWT 
 - **Exact Financial Precision:** Money persists as integer cents in SQLite to guarantee deterministic ordering and sums.
 - **Zero-Model Schema Reflection:** `/api/v1/schema/*` dynamically inspects live database metadata via parameterized reflection queries without rigid hardcoded table models.
 - **Production Guardrails:** Startup validators refuse unsafe secrets or demo data outside `Development`.
+- **Human-Engineered Craftsmanship (Zero AI-Slop):** Produce intentional, top-percent senior-engineer code, Admin UI, and documentation free of generic template clichés, padded fluff, or unverified claims.
 
 ## 3. Mandatory Verification Gates
 Before committing or claiming completion, run:
