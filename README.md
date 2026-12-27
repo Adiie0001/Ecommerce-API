@@ -16,10 +16,22 @@ things that have not been exercised are listed at the end.
 
 ## Contents
 
-- [Run it](#run-it) · [Configuration](#configuration) · [API](#api) · [Authentication](#authentication)
+- [Screenshots](#screenshots) · [Run it](#run-it) · [Configuration](#configuration) · [API](#api) · [Authentication](#authentication)
 - [Recommendations](#recommendations) · [Admin console](#admin-console) · [Quality gates](#quality-gates)
 - [Docker](#docker) · [Design decisions](#design-decisions) · [Project layout](#project-layout)
 - [Changes since the first release](#changes-since-the-first-release) · [Known limits](#known-limits)
+
+## Screenshots
+
+Captured from a fresh local `Development` run against the real .NET 10 API and React 19 admin console (no mockups).
+
+| React 19 Admin Console | Recommendation tester (deterministic rules) |
+| --- | --- |
+| ![Ecommerce-API Admin Console](docs/screenshots/admin-console.webp) | ![Ecommerce-API Recommendations](docs/screenshots/recommendations.webp) |
+
+**Swagger UI (OpenAPI 3.0 & JWT refresh-token rotation):**
+
+![Ecommerce-API Swagger Auth](docs/screenshots/swagger-auth.webp)
 
 ## Run it
 
